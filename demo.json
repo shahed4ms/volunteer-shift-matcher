@@ -1,0 +1,5 @@
+[
+  {"name": "Asha", "shifts": ["morning", "evening"]},
+  {"name": "Dev", "shifts": ["evening"]},
+  {"name": "Kim", "shifts": []}
+]
